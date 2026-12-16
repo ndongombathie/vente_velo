@@ -1,13 +1,21 @@
 spring:
     application:
         name: vente_velo
-        port: 8080
+    
     datasource:
-        url: jdbc:mysql://localhost:3306/${DB_NAME:vente_velo}
         username: "${MYSQL_USERNAME:root}"
         password: "${MYSQL_PASSWORD:042002}"
         driver-class-name: com.mysql.cj.jdbc.Driver
+
+    profiles:
+        active:
+        - vente
+        - production
+        
     jpa:
         hibernate:
             ddl-auto: update
         show-sql: true
+server:
+    port: 8080
+
