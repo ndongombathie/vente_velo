@@ -8,7 +8,7 @@ import jakarta.persistence.Id;
 import jakarta.persistence.Table;
 
 @Entity
-@Table(name = "MARQUE")
+@Table(name = "marque")
 public class Marque {
 
     @Id 

@@ -15,7 +15,6 @@ import lombok.Setter;
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
-@Table(name = "CONTACT")
 public class Adresse {
 
     @Column(name="TELEPHONE", nullable = true)

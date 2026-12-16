@@ -8,7 +8,7 @@ import jakarta.persistence.Id;
 import jakarta.persistence.Table;
 
 @Entity
-@Table(name = "CATEGORIE")
+@Table(name = "categorie")
 public class Categorie {
     @Id 
     @GeneratedValue(strategy = GenerationType.IDENTITY)

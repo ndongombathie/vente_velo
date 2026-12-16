@@ -6,7 +6,7 @@ import jakarta.persistence.Entity;
 import jakarta.persistence.Table;
 
 @Entity
-@Table(name = "ARTICLE_COMMANDE")
+@Table(name = "article_commande")
 public class ArticleCommande {
 
     @EmbeddedId
