@@ -3,18 +3,18 @@ spring:
         name: vente_velo
     
     datasource:
-        username: "${MYSQL_USERNAME:root}"
-        password: "${MYSQL_PASSWORD:042002}"
+        username: "${MYSQL_USERNAME}"
+        password: "${MYSQL_PASSWORD}"
         driver-class-name: com.mysql.cj.jdbc.Driver
 
     profiles:
         active:
         - vente
         - production
-        
+
     jpa:
         hibernate:
-            ddl-auto: update
+            ddl-auto: create
         show-sql: true
 server:
     port: 8080
