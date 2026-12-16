@@ -1,0 +1,24 @@
+package com.vente.velo.vente_velo.vente.entities;
+
+import jakarta.persistence.Column;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
+import jakarta.persistence.Id;
+import jakarta.persistence.MappedSuperclass;
+import lombok.Getter;
+import lombok.Setter;
+
+@MappedSuperclass
+@Getter
+@Setter
+public class Personne {
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+    
+    @Column(name="nom", nullable = false)
+    private String nom;
+
+    @Column(name="prenom", nullable = false)
+    private String prenom ;
+}
