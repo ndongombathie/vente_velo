@@ -8,13 +8,13 @@ import jakarta.persistence.Id;
 import jakarta.persistence.Table;
 
 @Entity
-@Table(name = "categorie")
+@Table(name = "CATEGORIE")
 public class Categorie {
     @Id 
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
     
 
-    @Column(name="nom", nullable = false)
+    @Column(name="NOM", nullable = false)
     private String nom;
 }

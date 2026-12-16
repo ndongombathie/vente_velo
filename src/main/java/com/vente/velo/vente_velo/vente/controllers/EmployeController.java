@@ -19,8 +19,6 @@ import org.springframework.web.bind.annotation.RequestMapping;
 public class EmployeController {
     private final EmployeService employeService;
 
-
-
     @GetMapping("")
     public List<Employe> getAll() {
         return employeService.getAll();

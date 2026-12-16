@@ -19,7 +19,7 @@ import lombok.NoArgsConstructor;
 import lombok.Setter;
 
 @Entity
-@Table(name = "commande")
+@Table(name = "COMMANDE")
 @Getter
 @Setter
 @NoArgsConstructor
@@ -29,32 +29,32 @@ public class Commande {
     private Long numero;
 
     @OneToOne
-    @JoinColumn(name="client_id",nullable = true)
+    @JoinColumn(name="CLIENT_ID",nullable = true)
     private Client client;
    
-    @Column(name="statut", nullable = false)
+    @Column(name="STATUT", nullable = false)
     private int statut;
     
-    @Column(name="date_commande", nullable = false)
+    @Column(name="DATE_COMMANDE", nullable = false)
     private LocalDateTime dateCommande;
 
-    @Column(name="date_livraison_voulue", nullable = false)
+    @Column(name="DATE_LIVRAISON_VOULUE", nullable = false)
     private LocalDateTime dateLivraisonVoulue;
 
-    @Column(name="date_livraison", nullable = false)
+    @Column(name="DATE_LIVRAISON", nullable = false)
     private LocalDateTime dateLivraison;
 
     @OneToOne
-    @JoinColumn(name="magasin_id",nullable = false)
+    @JoinColumn(name="MAGASIN_ID",nullable = false)
     private Magasin magasin;
 
     @OneToOne
-    @JoinColumn(name="vendeur_id",nullable = false)
+    @JoinColumn(name="VENDEUR_ID",nullable = false)
     private Employe employe;
 
     @ManyToMany
-    @JoinTable(name = "article_commande",
-        joinColumns=@JoinColumn(name="commande_id")
+    @JoinTable(name = "ARTICLE_COMMANDE",
+        joinColumns=@JoinColumn(name="COMMANDE_ID")
     )
     private  List<Produit> produit;
 

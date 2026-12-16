@@ -11,9 +11,9 @@ import lombok.Setter;
 @Getter
 @Setter
 public class StockId implements Serializable {
-    @Column(name="magasin_id", nullable = false)
+    @Column(name="MAGASIN_ID", nullable = false)
     private Long magasinId;
     
-    @Column(name="produit_id", nullable = false)
+    @Column(name="PRODUIT_ID", nullable = false)
     private Long produitId;
 }

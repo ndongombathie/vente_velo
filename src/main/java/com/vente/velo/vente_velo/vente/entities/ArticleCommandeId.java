@@ -12,9 +12,9 @@ import lombok.Setter;
 @Builder
 public class ArticleCommandeId {
 
-    @Column(name = "numero_commande")
+    @Column(name = "NUMERO_COMMANDE")
     private Integer numeroCommande;
 
-    @Column(name = "ligne")
+    @Column(name = "LIGNE")
     private Integer ligne;
 }

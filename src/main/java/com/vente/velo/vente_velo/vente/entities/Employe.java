@@ -13,7 +13,7 @@ import lombok.NoArgsConstructor;
 import lombok.Setter;
 
 @Entity
-@Table(name="name")
+@Table(name="NAME")
 @Getter
 @Setter
 @NoArgsConstructor
@@ -21,22 +21,22 @@ import lombok.Setter;
 @Builder
 public class Employe extends Personne {
 
-    @Column(name="email", nullable = false)
+    @Column(name="EMAIL", nullable = false)
     private String email;
 
-    @Column(name="telephone", nullable = true)
+    @Column(name="TELEPHONE", nullable = true)
     private String telephone;
 
-    @Column(name="actif", nullable = false)
+    @Column(name="ACTIF", nullable = false)
     private String actif;
 
     @ManyToOne
-    @JoinColumn(name="magasin_id",nullable = false)
+    @JoinColumn(name="MAGASIN_ID",nullable = false)
     private Magasin magasin;
 
 
     @OneToOne
-    @JoinColumn(name="manager_id",nullable = true)
+    @JoinColumn(name="MANAGER_ID",nullable = true)
     private Employe manager;
     
 }

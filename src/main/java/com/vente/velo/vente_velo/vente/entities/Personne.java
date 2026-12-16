@@ -16,9 +16,9 @@ public class Personne {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
     
-    @Column(name="nom", nullable = false)
+    @Column(name="NOM", nullable = false)
     private String nom;
 
-    @Column(name="prenom", nullable = false)
+    @Column(name="PRENOM", nullable = false)
     private String prenom ;
 }

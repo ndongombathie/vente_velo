@@ -15,19 +15,19 @@ import lombok.Setter;
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
-@Table(name = "contact")
+@Table(name = "CONTACT")
 public class Adresse {
 
-    @Column(name="telephone", nullable = true)
+    @Column(name="TELEPHONE", nullable = true)
     private String telephone;
     
-    @Column(name="email", nullable = true)
+    @Column(name="EMAIL", nullable = true)
     private String email;
 
-    @Column(name="adresse", nullable = true)
+    @Column(name="ADRESSE", nullable = true)
     private String adresse;
     
 
-    @Column(name="ville", nullable = true)
+    @Column(name="VILLE", nullable = true)
     private String ville;
 }

@@ -6,18 +6,18 @@ import jakarta.persistence.Entity;
 import jakarta.persistence.Table;
 
 @Entity
-@Table(name = "article_commande")
+@Table(name = "ARTICLE_COMMANDE")
 public class ArticleCommande {
 
     @EmbeddedId
     private ArticleCommandeId id;
 
-    @Column(name = "quantite", nullable = false)
+    @Column(name = "QUANTITE", nullable = false)
     private Integer quantite;
 
-    @Column(name = "prix_depart", nullable = false)
+    @Column(name = "PRIX_DEPART", nullable = false)
     private double prixDepart;
 
-    @Column(name = "remise", nullable = false)
+    @Column(name = "REMISE", nullable = false)
     private double remise;
 }

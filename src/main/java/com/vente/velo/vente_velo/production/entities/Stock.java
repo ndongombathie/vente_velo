@@ -5,11 +5,11 @@ import jakarta.persistence.Id;
 import jakarta.persistence.Table;
 
 @Entity
-@Table(name = "stock")
+@Table(name = "STOCK")
 public class Stock {
     @Id
     private StockId id;
     
-    @Column(name="quantite",nullable = true)
+    @Column(name="QUANTITE",nullable = true)
     private Integer quantite;       
 }

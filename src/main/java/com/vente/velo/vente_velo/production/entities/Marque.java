@@ -8,7 +8,7 @@ import jakarta.persistence.Id;
 import jakarta.persistence.Table;
 
 @Entity
-@Table(name = "marque")
+@Table(name = "MARQUE")
 public class Marque {
 
     @Id 
@@ -16,6 +16,6 @@ public class Marque {
     private Long id;
     
 
-    @Column(name="nom", nullable = false)
+    @Column(name="NOM", nullable = false)
     private String nom;
 }

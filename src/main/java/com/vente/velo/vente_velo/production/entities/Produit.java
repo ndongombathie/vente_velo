@@ -17,35 +17,35 @@ import jakarta.persistence.Table;
 
 
 @Entity
-@Table(name = "produit")
+@Table(name = "PRODUIT")
 public class Produit {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
   
-    @Column(name="nom", nullable = false)
+    @Column(name="NOM", nullable = false)
     private String nom;
 
     @ManyToOne
-    @JoinColumn(name = "marque_id", nullable = false)
+    @JoinColumn(name = "MARQUE_ID", nullable = false)
     private Marque marque;
     
 
     @ManyToOne
-    @JoinColumn(name = "categorie_id", nullable = false)
+    @JoinColumn(name = "CATEGORIE_ID", nullable = false)
     private Categorie categorie;
     
 
-    @Column(name="annee_model", nullable = false)
+    @Column(name="ANNEE_MODEL", nullable = false)
     private int anneeModel;
 
-    @Column(name="prix_depart", nullable = false)
+    @Column(name="PRIX_DEPART", nullable = false)
     private double prixDepart;
 
     @ManyToMany
-    @JoinTable(name = "stock",
-        joinColumns = @JoinColumn(name = "produit_id"),
-        inverseJoinColumns = @JoinColumn(name = "magasin_id"))
+    @JoinTable(name = "STOCK",
+        joinColumns = @JoinColumn(name = "PRODUIT_ID"),
+        inverseJoinColumns = @JoinColumn(name = "MAGASIN_ID"))
     private List<Magasin> magasins;
    
 }

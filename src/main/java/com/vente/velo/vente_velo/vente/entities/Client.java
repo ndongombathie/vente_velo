@@ -10,7 +10,7 @@ import lombok.NoArgsConstructor;
 import lombok.Setter;
 
 @Entity
-@Table(name = "client")
+@Table(name = "CLIENT")
 @Getter
 @Setter
 @NoArgsConstructor
@@ -20,9 +20,9 @@ public class Client extends Personne {
     @Embedded
     private Adresse contact;
 
-    @Column(name="etat", nullable = true)
+    @Column(name="ETAT", nullable = true)
     private String etat;
     
-    @Column(name="code_zip", nullable = true)
+    @Column(name="CODE_ZIP", nullable = true)
     private String codeZip;
 }   

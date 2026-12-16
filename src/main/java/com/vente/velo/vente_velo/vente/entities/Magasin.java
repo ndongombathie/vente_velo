@@ -13,7 +13,7 @@ import lombok.NoArgsConstructor;
 import lombok.Setter;
 
 @Entity
-@Table(name = "magasin")
+@Table(name = "MAGASIN")
 @Getter
 @Setter
 @NoArgsConstructor
@@ -23,16 +23,16 @@ public class Magasin {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @Column(name="nom", nullable = false)
+    @Column(name="NOM", nullable = false)
     private  String nom;
      
     @Embedded
     private Adresse contact;
 
-    @Column(name="etat", nullable = true)
+    @Column(name="ETAT", nullable = true)
     private String etat;
     
-    @Column(name="code_zip", nullable = true)
+    @Column(name="CODE_ZIP", nullable = true)
     private String codeZip;
 
 }
